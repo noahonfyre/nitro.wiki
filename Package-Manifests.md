@@ -3,6 +3,14 @@ Package Manifest files (NPKG) are files, you can add to your repository to let N
 # The "package" key
 The value of the "package" key has to be the repository name of your project. e.g. NoahOnFyre/Nitro.
 
+# The "manifest_version" key
+The version of your manifest file, to determine which values can be used.
+
+# The "type" key
+Determines the type of your project. You can see a list of types [here.](#package-types)
+
+# The ""
+
 # Package Types
 Packages can have lots of different types. You can see a table below.
 | Package Type | What does it do?                                          |
